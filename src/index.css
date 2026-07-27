@@ -1,0 +1,16 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #f8fafc; background: #0f172a; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; border: 0; border-radius: .5rem; padding: .65rem .9rem; background: #2563eb; color: white; }
+button:disabled { opacity: .6; cursor: wait; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 1rem max(1rem, calc((100% - 1200px)/2)); background: #111827; }
+.header nav { display: flex; align-items: center; gap: 1rem; }
+a { color: #bfdbfe; text-decoration: none; } .brand { font-size: 1.25rem; font-weight: 800; color: white; }
+.page { width: min(1200px, calc(100% - 2rem)); margin: 0 auto; padding: 2rem 0; }
+.hero form { display: flex; gap: .5rem; max-width: 650px; } input { width: 100%; padding: .7rem .8rem; border-radius: .5rem; border: 1px solid #475569; }
+.movie-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.movie-card { overflow: hidden; border-radius: .75rem; background: #1e293b; } .movie-card img, .poster-fallback { width: 100%; aspect-ratio: 2/3; object-fit: cover; background: #334155; display: grid; place-items: center; }
+.movie-card__body { padding: .8rem; } .movie-card h3 { margin: 0 0 .4rem; font-size: 1rem; } .movie-card p { color: #cbd5e1; font-size: .875rem; }
+.error { color: #fecaca; } .notice { color: #bbf7d0; } .danger { background: #b91c1c; } .auth-card { display: grid; gap: 1rem; width: min(420px, 100%); margin: 2rem auto; padding: 1.5rem; background: #1e293b; border-radius: .75rem; } .auth-card label { display: grid; gap: .4rem; } .link-button { background: transparent; color: #bfdbfe; }
+@media (max-width: 600px) { .header { gap: 1rem; align-items: flex-start; flex-direction: column; } .hero form { flex-direction: column; } }
